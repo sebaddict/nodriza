@@ -1,258 +1,39 @@
 <!DOCTYPE html>
-<html lang="es">
-<head>
-<meta charset="UTF-8"/>
-<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Cuestionario — NODRIZA Agencia Digital</title>
+<html lang="es"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cuestionario, NODRIZA Agencia Digital</title>
 <meta name="description" content="Elegí el módulo que necesitás y respondé el cuestionario: con eso preparamos una propuesta pensada para tu marca, no una plantilla."/>
 <link rel="canonical" href="https://www.nodrizaestudio.com.ar/cuestionario.html"/>
-<link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<script src="/seguimiento.js" defer></script>
 <link rel="icon" href="/favicon.ico" sizes="any"/>
 <link rel="apple-touch-icon" href="/apple-icon.png"/>
-<meta name="theme-color" content="#2E4E42"/>
 <meta property="og:type" content="website"/>
 <meta property="og:site_name" content="Nodriza"/>
 <meta property="og:locale" content="es_AR"/>
-<meta property="og:title" content="Cuestionario — NODRIZA Agencia Digital"/>
+<meta property="og:title" content="Cuestionario, NODRIZA Agencia Digital"/>
 <meta property="og:description" content="Elegí el módulo que necesitás y respondé el cuestionario: con eso preparamos una propuesta pensada para tu marca, no una plantilla."/>
 <meta property="og:url" content="https://www.nodrizaestudio.com.ar/cuestionario.html"/>
 <meta property="og:image" content="https://www.nodrizaestudio.com.ar/nodriza-compartir.png"/>
 <meta property="og:image:width" content="1200"/>
 <meta property="og:image:height" content="630"/>
-<meta property="og:image:alt" content="Nodriza — identidad orgánica y tecnología"/>
+<meta property="og:image:alt" content="Nodriza, identidad orgánica y tecnología"/>
 <meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:title" content="Cuestionario — NODRIZA Agencia Digital"/>
+<meta name="twitter:title" content="Cuestionario, NODRIZA Agencia Digital"/>
 <meta name="twitter:description" content="Elegí el módulo que necesitás y respondé el cuestionario: con eso preparamos una propuesta pensada para tu marca, no una plantilla."/>
 <meta name="twitter:image" content="https://www.nodrizaestudio.com.ar/nodriza-compartir.png"/>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<style>
-:root{--verde:#2E4E42;--verde-dark:#1e352c;--crema:#F7F1E6;--arena:#D2C4A7;--arena-dark:#b8a98a;--blanco:#FDFAF4;--gris:#6b7280;--font-title:'Playfair Display',serif;--font-body:'Montserrat',sans-serif}
-*{box-sizing:border-box;margin:0;padding:0}body{font-family:var(--font-body);background:var(--crema);color:#1a1a1a;line-height:1.6}a{text-decoration:none;color:inherit}
-.container{max-width:900px;margin:0 auto;padding:0 24px}
-.top-nav{background:rgba(247,241,230,.97);backdrop-filter:blur(16px);padding:14px 0;border-bottom:1px solid rgba(210,196,167,.3);position:sticky;top:0;z-index:100}
-.nav-inner{display:flex;align-items:center;justify-content:space-between;max-width:900px;margin:0 auto;padding:0 24px}
-.nav-logo{display:flex;align-items:center;gap:10px}
-.nav-logo img{width:36px;height:36px;border-radius:50%}
-.nav-logo-text{font-family:var(--font-title);font-weight:900;font-size:16px;color:var(--verde);line-height:1.1}
-.nav-logo-text small{font-size:8px;font-weight:500;letter-spacing:.14em;color:var(--arena-dark);text-transform:uppercase;display:block}
-.back-btn{font-size:12px;font-weight:600;color:var(--verde);padding:7px 16px;border-radius:100px;border:1.5px solid rgba(46,78,66,.3);transition:all .3s}
-.back-btn:hover{background:var(--verde);color:var(--crema)}
-
-.hero{background:var(--verde);padding:80px 0 60px;color:var(--crema);text-align:center}
-.hero h1{font-family:var(--font-title);font-size:clamp(32px,5vw,48px);font-weight:900;margin-bottom:12px}
-.hero p{font-size:15px;color:var(--arena);max-width:550px;margin:0 auto;line-height:1.8}
-
-.cards{padding:60px 0 80px}
-.cards h2{font-family:var(--font-title);font-size:24px;color:var(--verde-dark);text-align:center;margin-bottom:32px}
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
-.card{background:var(--blanco);border-radius:20px;padding:36px 28px;border:1px solid rgba(210,196,167,.35);transition:all .4s;position:relative;overflow:hidden;cursor:pointer}
-.card::before{content:'';position:absolute;top:0;left:0;width:4px;height:100%;background:var(--verde);transform:scaleY(0);transform-origin:bottom;transition:transform .4s}
-.card:hover::before{transform:scaleY(1)}
-.card:hover{transform:translateY(-6px);box-shadow:0 16px 48px rgba(46,78,66,.12)}
-.card-icon{color:var(--verde);margin-bottom:16px;opacity:.7}
-.card h3{font-family:var(--font-title);font-size:22px;font-weight:700;color:var(--verde-dark);margin-bottom:8px}
-.card p{font-size:13px;color:var(--gris);line-height:1.7;margin-bottom:16px}
-.card .link{font-size:12px;font-weight:700;color:var(--verde);letter-spacing:.04em;display:inline-flex;align-items:center;gap:6px;transition:gap .3s}
-.card:hover .link{gap:12px}
-
-footer{background:var(--verde-dark);padding:24px 0;text-align:center;color:rgba(247,241,230,.35);font-size:11px}
-
-@media(max-width:640px){.grid{grid-template-columns:1fr}.hero{padding:60px 0 40px}}
-
-/* Contacto en el pie: el mismo dato en todas las paginas, y enlazado de verdad.
-   Antes el correo era un marcador de Cloudflare que ya no se resuelve: se veia
-   "[email protected]" y el enlace no llevaba a ningun lado. */
-.footer-contacto { margin-top: 10px; font-size: .82rem; opacity: .8; }
-.footer-contacto a { color: inherit; text-decoration: none; }
-.footer-contacto a:hover { text-decoration: underline; }
-
-/* El color de este boton iba en el atributo style, que le gana a la hoja de
-   estilos: al pasar el cursor el fondo se oscurecia y el texto quedaba del
-   mismo color, invisible. */
-.btn-cuestionario { border-color: var(--arena); }
-.btn-cuestionario:hover { background: var(--verde); color: var(--crema); border-color: var(--verde); }
-
-/* ==========================================
-   NODRIZA · CELULARES Y TABLETS
-   ==========================================
-
-   1. La página nunca puede ser más ancha que la pantalla. Si lo es, el
-      navegador del celular agranda su "lienzo" y todo lo que está fijo
-      —la barra de arriba, el menú— se estira y se va para afuera.
-   2. Lo que se toca con el dedo necesita 44px de alto. Menos que eso es
-      apuntar con precisión de mouse en una pantalla que no tiene mouse.
-   3. Los campos de formulario, 16px de letra: con menos, iOS hace zoom
-      solo al tocarlos y descoloca la página.
-   ========================================== */
-html, body { max-width: 100%; overflow-x: hidden; }
-@supports (overflow-x: clip) { html, body { overflow-x: clip; } }
-img, svg, video, canvas, iframe { max-width: 100%; }
-
-@media (max-width: 900px) {
-  .footer-contacto { font-size: .9rem; opacity: .9; line-height: 2; }
-  .footer-contacto a {
-    display: inline-block; padding: 8px 0; min-height: 44px;
-    line-height: 28px; text-decoration: underline; text-underline-offset: 3px;
-  }
-  input, select, textarea { font-size: 16px; }
-  a.btn, button, .btn { min-height: 44px; }
-}
-
-/* NODRIZA · dedos en las páginas internas */
-@media (max-width: 900px) {
-  a[href="index.html"], .back-link, .btn-volver {
-    display: inline-flex; align-items: center; min-height: 44px;
-  }
-}
-
-/* ==========================================
-   NODRIZA · LEGIBILIDAD EN EL TELEFONO
-   ==========================================
-   Las etiquetas en mayúsculas del sitio iban a 8, 9 y 10 píxeles con mucho
-   espaciado entre letras. En un monitor se leen; en un teléfono, no.
-   Acá solo se les pone un piso, de 900px para abajo. El escritorio no cambia.
-   ========================================== */
-@media (max-width: 900px) {
-  .nav-logo-text small, .top-nav-logo small,
-  .nav-logo-text span:last-child {
-    font-size: 10px !important;
-    letter-spacing: 0.12em !important;
-  }
-
-  .tag, .hero .tag, .doc-header .tag, .badge, .badge-text,
-  .plan-sub, .plan-module, .kpi-label, .hub-tag,
-  .pmc .pt, .sd, .step-tag, .service-tag, .orbit-info-tag {
-    font-size: 11px !important;
-    line-height: 1.5;
-  }
-
-  /* Blancos para el dedo donde hoy no llegan a 44px. */
-  .back-btn { padding: 12px 20px; min-height: 44px; }
-  .pl, .pmc .pl { min-height: 44px; }
-
-  /* Un poco más de aire entre renglones: una columna angosta se lee mejor. */
-  .doc-body p, .sp, .pr p { line-height: 1.75; }
-}
-
-/* En los teléfonos más angostos, dos columnas de 145px no son dos columnas:
-   son dos tiras donde no entra ninguna palabra. */
-@media (max-width: 420px) {
-  .values-grid, .kpi-grid { grid-template-columns: 1fr !important; }
-  .kpi-grid { gap: 20px !important; }
-}
-
-
-/* ==========================================
-   NODRIZA · ESCALA DE TEXTO
-   ==========================================
-   Cuatro tamanos, uno por papel. Antes el mismo papel aparecia a 11, 12, 13,
-   14, 15, 16 y 17px segun la pagina, con seis interlineados distintos
-   (1,50 · 1,60 · 1,70 · 1,75 · 1,80 · 1,85). Medido pagina por pagina.
-
-     entrada  17 / 1,80   la bajada que sigue a un titulo
-     cuerpo   15 / 1,75   el texto corrido
-     apoyo    14 / 1,65   lo que vive dentro de una tarjeta o una lista
-     legal    12 / 1,60   el pie de pagina
-
-   Va marcada como obligatoria a proposito: es la escala del sistema y tiene
-   que ganarle a las reglas sueltas de cada pagina, que son las que habian
-   dejado el mismo texto de siete tamanos distintos. No toca ningun titulo ni
-   ninguna etiqueta en mayusculas.
-   ========================================== */
-
-/* — entrada — */
-body .section-subtitle,
-body .hero-subtitle,
-body .doc-header p,
-body p.desc,
-body p.intro {
-  font-size: 17px !important; line-height: 1.8 !important;
-}
-
-/* — cuerpo — */
-body .doc-body p,
-body .step-body p,
-body .phase p,
-body .success-msg p,
-body p.sp,
-body p.sub,
-body .cta-bar p,
-body .identidad-text p,
-body .container > p {
-  font-size: 15px !important; line-height: 1.75 !important;
-}
-
-/* — apoyo: dentro de tarjetas y listas — */
-body .pr p,
-body .card p,
-body .service-card-desc,
-body .hub-desc,
-body .step-desc,
-body .value-desc,
-body .prop-for,
-body .feat span,
-body .dim span,
-body .prop-item,
-body .service-features li,
-body .pmc li,
-body .sc li,
-body .del-list li,
-body .plan-features li,
-body td {
-  font-size: 14px !important; line-height: 1.65 !important;
-}
-
-/* — legal: el pie. Va ultimo para que gane sobre `cuerpo`. — */
-body footer p,
-body .footer-bottom p,
-body .footer-tagline,
-body footer .container > p {
-  font-size: 12px !important; line-height: 1.6 !important;
-}
-
-</style>
+<meta name="theme-color" content="#F2D3C0">
+<link rel="preload" href="fonts/pf-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+<style>:root{--fondo:#F2D3C0;--tinta:#1C3129}</style>
+<script src="/seguimiento.js" defer></script>
+<script src="app.js" defer></script>
 </head>
-<body>
-<nav class="top-nav"><div class="nav-inner">
-  <a href="index.html" class="nav-logo"><img src="/img/nodriza-isotipo-nav.jpg" width="44" height="44" alt="Nodriza"><div class="nav-logo-text">NODRIZA<small>Agencia Digital</small></div></a>
-  <a href="index.html" class="back-btn">← Volver</a>
-</div></nav>
-
-<section class="hero"><div class="container">
-  <h1>Cuestionario<br>de Diagnóstico</h1>
-  <p>Elegí el módulo que mejor se adapte a lo que necesitás. El cuestionario nos ayuda a conocer tu marca y diseñar la estrategia perfecta.</p>
-</div></section>
-
-<section class="cards"><div class="container">
-  <h2>¿Qué necesitás para tu marca?</h2>
-  <div class="grid">
-    <a href="cuestionario-identidad.html" class="card">
-      <div class="card-icon"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg></div>
-      <h3>Identidad Orgánica</h3>
-      <p>Branding, manual de marca, identidad visual y estrategia de comunicación.</p>
-      <span class="link">Iniciar cuestionario →</span>
-    </a>
-    <a href="cuestionario-web.html" class="card">
-      <div class="card-icon"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/><path d="m7 8 3 3-3 3"/><path d="M13 14h4"/></svg></div>
-      <h3>Desarrollo Web / App</h3>
-      <p>Sitio web, landing page, e-commerce o aplicación web/móvil.</p>
-      <span class="link">Iniciar cuestionario →</span>
-    </a>
-    <a href="cuestionario-automatizacion.html" class="card">
-      <div class="card-icon"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2v4"/><path d="m16.2 7.8 2.9-2.9"/><path d="M18 12h4"/><path d="m16.2 16.2 2.9 2.9"/><path d="M12 18v4"/><path d="m4.9 19.1 2.9-2.9"/><path d="M2 12h4"/><path d="m4.9 4.9 2.9 2.9"/><circle cx="12" cy="12" r="4"/></svg></div>
-      <h3>Automatización</h3>
-      <p>Flujos automatizados, integraciones y eliminación de tareas manuales.</p>
-      <span class="link">Iniciar cuestionario →</span>
-    </a>
-    <a href="cuestionario-agentes.html" class="card">
-      <div class="card-icon"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/></svg></div>
-      <h3>Agentes Digitales</h3>
-      <p>Chatbots, agentes de atención, generación de contenido y análisis con tecnología.</p>
-      <span class="link">Iniciar cuestionario →</span>
-    </a>
-  </div>
-</div></section>
-
-<footer><div class="container"><p>&copy; 2026 Nodriza Agencia Digital. Todos los derechos reservados.</p><p class="footer-contacto"><a href="mailto:ssilva@nodrizaestudio.com.ar">ssilva@nodrizaestudio.com.ar</a><span aria-hidden="true"> &middot; </span><a href="https://wa.me/5491123780857" rel="noopener">+54 11 2378-0857</a><span aria-hidden="true"> &middot; </span>Buenos Aires, Argentina</p></div></footer>
+<body data-paginas="index.html,modulo-identidad.html,modulo-web.html,modulo-automatizacion.html,modulo-agentes.html,metodo-raiz-viva.html,metodo-punto01-diagnostico.html,metodo-punto02-identidad.html,metodo-punto03-presencia.html,metodo-punto04-posicionamiento.html,metodologia-sprints-nodriza.html,plan-accion-identidad.html,plan-accion-web.html,plan-accion-automatizacion.html,plan-accion-agentes.html,contacto.html,cuestionario.html,cuestionario-identidad.html,cuestionario-web.html,cuestionario-automatizacion.html,cuestionario-agentes.html,empezar.html">
+<a class="saltar" href="#principal">Ir al contenido</a>
+<canvas id="gl" aria-hidden="true"></canvas>
+<header class="nav"><a class="marca" href="index.html" aria-label="Nodriza, inicio"><img src="img/isotipo-96.png" alt="" width="40" height="40"><span>NODRIZA</span></a>
+<nav aria-label="Principal"><a href="metodo-raiz-viva.html">Método Raíz Viva</a><a href="index.html#modulos">Módulos</a><a class="x" href="metodologia-sprints-nodriza.html">Cómo trabajamos</a><a href="contacto.html">Contacto</a><a class="portal" href="https://portal.nodrizaestudio.com.ar">Portal de clientes</a><button class="abre" type="button" aria-expanded="false" aria-controls="menu"><i aria-hidden="true"></i><span>Menú</span></button></nav></header>
+<div class="menu" id="menu" inert><ul><li><a href="index.html" data-f="capullo" data-b="#E8835F" data-c="#1C3129" data-h="#2E4E42,#6FA36A,#CFE0B8" data-l="1">Inicio</a></li><li><a href="metodo-raiz-viva.html" data-f="helecho" data-b="#CFE0B8" data-c="#1C3129" data-h="#2E4E42,#5B8A54,#E8835F" data-l="1">Método Raíz Viva</a></li><li><a href="modulo-identidad.html" data-f="flor" data-b="#2E4E42" data-c="#F7F1E6" data-h="#E8835F,#F2A98F,#EDB044" data-l="1">Identidad Orgánica</a></li><li><a href="modulo-web.html" data-f="pantallas" data-b="#EDB044" data-c="#1C3129" data-h="#2E4E42,#A9502F,#F7F1E6" data-l="1">Desarrollo Web/App</a></li><li><a href="modulo-automatizacion.html" data-f="cadena" data-b="#F2D3C0" data-c="#1C3129" data-h="#A9502F,#EDB044,#2E4E42" data-l="1">Automatización</a></li><li><a href="modulo-agentes.html" data-f="asistente" data-b="#3A7650" data-c="#F7F1E6" data-h="#F7F1E6,#1C3129,#E8835F" data-l="1">Agentes Digitales</a></li><li><a href="metodologia-sprints-nodriza.html" data-f="ola" data-b="#F7F1E6" data-c="#1C3129" data-h="#E8835F,#2E4E42,#EDB044" data-l="1">Cómo trabajamos</a></li><li><a href="https://portal.nodrizaestudio.com.ar" data-f="puerta" data-b="#2E4E42" data-c="#F7F1E6" data-h="#E8835F,#F2A98F,#EDB044" data-l="1">Portal de clientes</a></li><li><a href="cuestionario.html" data-f="interrogacion" data-b="#F2A98F" data-c="#1C3129" data-h="#2E4E42,#A9502F,#5B8A54" data-l="1">Cuestionario</a></li><li><a href="contacto.html" data-f="bocadillo" data-b="#F3C65B" data-c="#1C3129" data-h="#E8835F,#A9502F,#3A7650" data-l="1">Contacto</a></li></ul></div>
+<div class="tallo" aria-hidden="true"><i></i></div>
+<main id="principal" tabindex="-1"><section class="e sub" data-f="interrogacion" data-b="#F2D3C0" data-c="#1C3129" data-h="#A9502F,#EDB044,#2E4E42" data-l="1" data-largo style="--c:#1C3129;--b:#F2D3C0;--h1:#A9502F;--h2:#EDB044;--h3:#2E4E42"><div class="v"><div class="t"><h1>¿Por dónde empezamos?</h1><p class="f">Elegí el módulo que más se parece a lo que necesitás. Con tus respuestas preparamos una propuesta para tu marca, no una plantilla.</p><div class="indice"><a href="cuestionario-identidad.html" data-ver data-f="flor" data-b="#2E4E42" data-c="#F7F1E6" data-h="#E8835F,#F2A98F,#EDB044" data-l="1"><b>Identidad Orgánica</b><span>La marca, antes que el logo. Buscamos lo que ya es y le damos voz, color y forma.</span></a><a href="cuestionario-web.html" data-ver data-f="pantallas" data-b="#EDB044" data-c="#1C3129" data-h="#2E4E42,#A9502F,#F7F1E6" data-l="1"><b>Desarrollo Web/App</b><span>Un sitio que carga rápido, se entiende en segundos y pide una sola cosa por pantalla.</span></a><a href="cuestionario-automatizacion.html" data-ver data-f="cadena" data-b="#F2D3C0" data-c="#1C3129" data-h="#A9502F,#EDB044,#2E4E42" data-l="1"><b>Automatización</b><span>Las tareas que se repiten pasan a hacerse solas. Las decisiones siguen siendo de una persona.</span></a><a href="cuestionario-agentes.html" data-ver data-f="asistente" data-b="#3A7650" data-c="#F7F1E6" data-h="#F7F1E6,#1C3129,#E8835F" data-l="1"><b>Agentes Digitales</b><span>Asistentes que conocen la marca, responden con su voz y saben cuándo llamar a una persona.</span></a></div><p class="nota">¿No sabés cuál? <a class="enl" href="contacto.html">Contanos y lo vemos juntos</a></p></div></div></section><section class="e  der" data-f="copa" data-b="#EDB044" data-c="#1C3129" data-h="#2E4E42,#A9502F,#F7F1E6" data-l="-1" data-largo style="--c:#1C3129;--b:#EDB044;--h1:#2E4E42;--h2:#A9502F;--h3:#F7F1E6"><div class="v"><div class="t"><h2>Cómo elegir</h2><div class="filas"><div class="fila hj"><h3>Si no saben quién sos</h3><p>Empezá por Identidad Orgánica. Sin una marca clara, lo demás empuja en el vacío.</p></div><div class="fila hj"><h3>Si te conocen pero no te escriben</h3><p>Desarrollo Web/App. Lo que falta es un lugar que explique y reciba.</p></div><div class="fila hj"><h3>Si no llegás a responder todo</h3><p>Automatización, para sacarte de encima lo que se repite.</p></div><div class="fila hj"><h3>Si te preguntan siempre lo mismo</h3><p>Agentes Digitales, para atender a cualquier hora con tu voz.</p></div><div class="fila hj"><h3>Si te pasan varias a la vez</h3><p>El Método Raíz Viva: se empieza por el diagnóstico y se ordena desde ahí.</p></div></div><div class="dupla"><a class="btn" href="metodo-raiz-viva.html">Conocer el método</a></div></div></div></section><section class="e una der" data-f="puerta" data-b="#2E4E42" data-c="#F7F1E6" data-h="#E8835F,#F2A98F,#EDB044" data-l="-1" style="--c:#F7F1E6;--b:#2E4E42;--h1:#E8835F;--h2:#F2A98F;--h3:#EDB044"><div class="v"><div class="t"><h2>¿Ya sos cliente?</h2><p class="f">Tus cuestionarios de trabajo se completan en el portal, a tu ritmo.</p><div class="dupla"><a class="btn" href="https://portal.nodrizaestudio.com.ar">Entrar al portal</a></div></div><footer class="pie"><span>NODRIZA, 2026</span><div><a href="mailto:ssilva@nodrizaestudio.com.ar">ssilva@nodrizaestudio.com.ar</a><a href="https://portal.nodrizaestudio.com.ar">Portal de clientes</a></div></footer></div></section></main>
 </body></html>

@@ -1,261 +1,39 @@
 <!DOCTYPE html>
-<html lang="es">
-<head>
-<meta charset="UTF-8"/>
-<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Metodología de Sprints — NODRIZA Agencia Digital</title>
+<html lang="es"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Metodología de Sprints, NODRIZA Agencia Digital</title>
 <meta name="description" content="Cómo trabajamos: sprints de 2 semanas, entregables concretos y validación humana en cada paso."/>
 <link rel="canonical" href="https://www.nodrizaestudio.com.ar/metodologia-sprints-nodriza.html"/>
-<link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<script src="/seguimiento.js" defer></script>
 <link rel="icon" href="/favicon.ico" sizes="any"/>
 <link rel="apple-touch-icon" href="/apple-icon.png"/>
-<meta name="theme-color" content="#2E4E42"/>
 <meta property="og:type" content="website"/>
 <meta property="og:site_name" content="Nodriza"/>
 <meta property="og:locale" content="es_AR"/>
-<meta property="og:title" content="Metodología de Sprints — NODRIZA Agencia Digital"/>
+<meta property="og:title" content="Metodología de Sprints, NODRIZA Agencia Digital"/>
 <meta property="og:description" content="Cómo trabajamos: sprints de 2 semanas, entregables concretos y validación humana en cada paso."/>
 <meta property="og:url" content="https://www.nodrizaestudio.com.ar/metodologia-sprints-nodriza.html"/>
 <meta property="og:image" content="https://www.nodrizaestudio.com.ar/nodriza-compartir.png"/>
 <meta property="og:image:width" content="1200"/>
 <meta property="og:image:height" content="630"/>
-<meta property="og:image:alt" content="Nodriza — identidad orgánica y tecnología"/>
+<meta property="og:image:alt" content="Nodriza, identidad orgánica y tecnología"/>
 <meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:title" content="Metodología de Sprints — NODRIZA Agencia Digital"/>
+<meta name="twitter:title" content="Metodología de Sprints, NODRIZA Agencia Digital"/>
 <meta name="twitter:description" content="Cómo trabajamos: sprints de 2 semanas, entregables concretos y validación humana en cada paso."/>
 <meta name="twitter:image" content="https://www.nodrizaestudio.com.ar/nodriza-compartir.png"/>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<style>
-:root{--verde:#2E4E42;--verde-light:#3d6657;--verde-dark:#1e352c;--crema:#F7F1E6;--arena:#D2C4A7;--arena-dark:#b8a98a;--blanco:#FDFAF4;--gris:#6b7280;--negro:#1a1a1a;--font-title:'Playfair Display',Georgia,serif;--font-body:'Montserrat',sans-serif}*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{font-family:var(--font-body);background:var(--crema);color:var(--negro);line-height:1.7}a{text-decoration:none;color:inherit}.container{max-width:960px;margin:0 auto;padding:0 24px}.top-nav{background:rgba(247,241,230,.96);backdrop-filter:blur(12px);padding:16px 0;border-bottom:1px solid rgba(210,196,167,.3);position:sticky;top:0;z-index:100}.top-nav-inner{display:flex;align-items:center;justify-content:space-between}.top-nav-logo{font-family:var(--font-title);font-weight:900;font-size:20px;color:var(--verde);letter-spacing:.06em}.top-nav-logo small{font-size:9px;font-weight:500;letter-spacing:.15em;color:var(--arena-dark);text-transform:uppercase;display:block}.back-btn{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--verde);padding:8px 20px;border-radius:100px;border:1.5px solid var(--verde);transition:all .3s}.back-btn:hover{background:var(--verde);color:var(--crema)}.doc-header{background:var(--verde-dark);padding:80px 0 60px;color:var(--crema)}.doc-header .tag{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--arena);border:1px solid var(--arena);padding:4px 14px;border-radius:100px;margin-bottom:20px}.doc-header h1{font-family:var(--font-title);font-size:clamp(34px,5vw,52px);font-weight:900;line-height:1.08;margin-bottom:20px}.doc-header p{font-size:16px;font-weight:300;color:var(--arena);max-width:650px;line-height:1.8}.kpi-strip{background:var(--verde);padding:40px 0}.kpi-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.kpi-item{text-align:center;color:var(--crema)}.kpi-num{font-family:var(--font-title);font-size:40px;font-weight:900;line-height:1;margin-bottom:4px}.kpi-label{font-size:10px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--arena)}.doc-body{padding:60px 0 20px}.doc-body h2{font-family:var(--font-title);font-size:30px;font-weight:700;color:var(--verde-dark);margin:56px 0 16px;padding-bottom:12px;border-bottom:2px solid var(--arena)}.doc-body h2:first-child{margin-top:0}.doc-body p{font-size:15px;color:var(--gris);margin-bottom:16px}.doc-body strong{color:var(--verde-dark)}.plan-map{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:32px 0}.pmc{border-radius:20px;padding:32px 28px;position:relative;overflow:hidden}.pmc.lt{background:var(--blanco);border:1px solid rgba(210,196,167,.4)}.pmc.dk{background:var(--verde);color:var(--crema)}.pmc .pt{font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin-bottom:12px}.pmc.lt .pt{color:var(--arena-dark)}.pmc.dk .pt{color:var(--arena)}.pmc h4{font-family:var(--font-title);font-size:24px;font-weight:700;margin-bottom:8px}.pmc.dk h4{color:var(--crema)}.pmc .ptm{font-size:12px;font-weight:600;margin-bottom:16px}.pmc.lt .ptm{color:var(--arena-dark)}.pmc.dk .ptm{color:var(--arena)}.pmc ul{list-style:none;display:flex;flex-direction:column;gap:8px}.pmc li{font-size:13px;font-weight:500;display:flex;align-items:center;gap:8px}.pmc.lt li{color:var(--verde)}.pmc.dk li{color:var(--arena)}.pmc li::before{content:'✓';width:18px;height:18px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:9px;flex-shrink:0}.pmc.lt li::before{background:rgba(46,78,66,.1);color:var(--verde)}.pmc.dk li::before{background:rgba(247,241,230,.12);color:var(--crema)}.pmc .pl{display:inline-flex;align-items:center;gap:6px;margin-top:20px;font-size:12px;font-weight:700;letter-spacing:.04em;transition:gap .3s}.pmc.lt .pl{color:var(--verde)}.pmc.dk .pl{color:var(--crema)}.pmc .pl:hover{gap:12px}.sg{display:grid;grid-template-columns:1fr;gap:20px;margin:32px 0}.sc{border-radius:20px;padding:32px;position:relative;overflow:hidden}.sc::before{content:'';position:absolute;top:0;left:0;width:4px;height:100%}.sc.lt{background:var(--blanco);border:1px solid rgba(210,196,167,.4)}.sc.lt::before{background:var(--verde)}.sc.dk{background:var(--verde);color:var(--crema)}.sc.dk::before{background:var(--arena)}.sn{font-family:var(--font-title);font-size:48px;font-weight:900;line-height:1;margin-bottom:8px}.sc.lt .sn{color:var(--arena);opacity:.5}.sc.dk .sn{color:rgba(247,241,230,.15)}.st{font-family:var(--font-title);font-size:22px;font-weight:700;margin-bottom:6px}.sc.dk .st{color:var(--crema)}.sd{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:14px}.sc.lt .sd{color:var(--arena-dark)}.sc.dk .sd{color:var(--arena)}.sp{font-size:14px;line-height:1.8;margin-bottom:16px}.sc.lt .sp{color:var(--gris)}.sc.dk .sp{color:var(--arena)}.sc ul{list-style:none;display:flex;flex-direction:column;gap:8px}.sc li{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:500}.sc.lt li{color:var(--verde)}.sc.dk li{color:var(--arena)}.sc li::before{content:'✓';width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:10px;flex-shrink:0}.sc.lt li::before{background:rgba(46,78,66,.1)}.sc.dk li::before{background:rgba(247,241,230,.12)}.pg{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin:32px 0}.pr{background:var(--blanco);border-radius:16px;padding:28px;border:1px solid rgba(210,196,167,.4)}.pr h4{font-family:var(--font-title);font-size:18px;font-weight:700;color:var(--verde-dark);margin-bottom:8px}.pr p{font-size:13px;color:var(--gris);line-height:1.7;margin:0}.cta-bar{background:var(--verde);padding:70px 0;text-align:center}.cta-bar h3{font-family:var(--font-title);font-size:34px;color:var(--crema);margin-bottom:12px}.cta-bar p{color:var(--arena);font-size:15px;margin-bottom:28px}.btn{display:inline-flex;align-items:center;gap:8px;padding:16px 36px;border-radius:100px;font-family:var(--font-body);font-weight:600;font-size:14px;border:none;cursor:pointer;background:var(--crema);color:var(--verde-dark);transition:all .3s}.btn:hover{transform:translateY(-2px);box-shadow:0 12px 40px rgba(0,0,0,.18)}footer{background:var(--verde-dark);padding:32px 0;text-align:center;color:rgba(247,241,230,.4);font-size:12px}@media(max-width:768px){.kpi-grid{grid-template-columns:repeat(2,1fr);gap:24px}.plan-map{grid-template-columns:1fr}}
-
-/* Contacto en el pie: el mismo dato en todas las paginas, y enlazado de verdad.
-   Antes el correo era un marcador de Cloudflare que ya no se resuelve: se veia
-   "[email protected]" y el enlace no llevaba a ningun lado. */
-.footer-contacto { margin-top: 10px; font-size: .82rem; opacity: .8; }
-.footer-contacto a { color: inherit; text-decoration: none; }
-.footer-contacto a:hover { text-decoration: underline; }
-
-/* El color de este boton iba en el atributo style, que le gana a la hoja de
-   estilos: al pasar el cursor el fondo se oscurecia y el texto quedaba del
-   mismo color, invisible. */
-.btn-cuestionario { border-color: var(--arena); }
-.btn-cuestionario:hover { background: var(--verde); color: var(--crema); border-color: var(--verde); }
-
-/* ==========================================
-   NODRIZA · CELULARES Y TABLETS
-   ==========================================
-
-   1. La página nunca puede ser más ancha que la pantalla. Si lo es, el
-      navegador del celular agranda su "lienzo" y todo lo que está fijo
-      —la barra de arriba, el menú— se estira y se va para afuera.
-   2. Lo que se toca con el dedo necesita 44px de alto. Menos que eso es
-      apuntar con precisión de mouse en una pantalla que no tiene mouse.
-   3. Los campos de formulario, 16px de letra: con menos, iOS hace zoom
-      solo al tocarlos y descoloca la página.
-   ========================================== */
-html, body { max-width: 100%; overflow-x: hidden; }
-@supports (overflow-x: clip) { html, body { overflow-x: clip; } }
-img, svg, video, canvas, iframe { max-width: 100%; }
-
-@media (max-width: 900px) {
-  .footer-contacto { font-size: .9rem; opacity: .9; line-height: 2; }
-  .footer-contacto a {
-    display: inline-block; padding: 8px 0; min-height: 44px;
-    line-height: 28px; text-decoration: underline; text-underline-offset: 3px;
-  }
-  input, select, textarea { font-size: 16px; }
-  a.btn, button, .btn { min-height: 44px; }
-}
-
-/* NODRIZA · dedos en las páginas internas */
-@media (max-width: 900px) {
-  a[href="index.html"], .back-link, .btn-volver {
-    display: inline-flex; align-items: center; min-height: 44px;
-  }
-}
-
-/* ==========================================
-   NODRIZA · LEGIBILIDAD EN EL TELEFONO
-   ==========================================
-   Las etiquetas en mayúsculas del sitio iban a 8, 9 y 10 píxeles con mucho
-   espaciado entre letras. En un monitor se leen; en un teléfono, no.
-   Acá solo se les pone un piso, de 900px para abajo. El escritorio no cambia.
-   ========================================== */
-@media (max-width: 900px) {
-  .nav-logo-text small, .top-nav-logo small,
-  .nav-logo-text span:last-child {
-    font-size: 10px !important;
-    letter-spacing: 0.12em !important;
-  }
-
-  .tag, .hero .tag, .doc-header .tag, .badge, .badge-text,
-  .plan-sub, .plan-module, .kpi-label, .hub-tag,
-  .pmc .pt, .sd, .step-tag, .service-tag, .orbit-info-tag {
-    font-size: 11px !important;
-    line-height: 1.5;
-  }
-
-  /* Blancos para el dedo donde hoy no llegan a 44px. */
-  .back-btn { padding: 12px 20px; min-height: 44px; }
-  .pl, .pmc .pl { min-height: 44px; }
-
-  /* Un poco más de aire entre renglones: una columna angosta se lee mejor. */
-  .doc-body p, .sp, .pr p { line-height: 1.75; }
-}
-
-/* En los teléfonos más angostos, dos columnas de 145px no son dos columnas:
-   son dos tiras donde no entra ninguna palabra. */
-@media (max-width: 420px) {
-  .values-grid, .kpi-grid { grid-template-columns: 1fr !important; }
-  .kpi-grid { gap: 20px !important; }
-}
-
-
-/* ==========================================
-   NODRIZA · ESCALA DE TEXTO
-   ==========================================
-   Cuatro tamanos, uno por papel. Antes el mismo papel aparecia a 11, 12, 13,
-   14, 15, 16 y 17px segun la pagina, con seis interlineados distintos
-   (1,50 · 1,60 · 1,70 · 1,75 · 1,80 · 1,85). Medido pagina por pagina.
-
-     entrada  17 / 1,80   la bajada que sigue a un titulo
-     cuerpo   15 / 1,75   el texto corrido
-     apoyo    14 / 1,65   lo que vive dentro de una tarjeta o una lista
-     legal    12 / 1,60   el pie de pagina
-
-   Va marcada como obligatoria a proposito: es la escala del sistema y tiene
-   que ganarle a las reglas sueltas de cada pagina, que son las que habian
-   dejado el mismo texto de siete tamanos distintos. No toca ningun titulo ni
-   ninguna etiqueta en mayusculas.
-   ========================================== */
-
-/* — entrada — */
-body .section-subtitle,
-body .hero-subtitle,
-body .doc-header p,
-body p.desc,
-body p.intro {
-  font-size: 17px !important; line-height: 1.8 !important;
-}
-
-/* — cuerpo — */
-body .doc-body p,
-body .step-body p,
-body .phase p,
-body .success-msg p,
-body p.sp,
-body p.sub,
-body .cta-bar p,
-body .identidad-text p,
-body .container > p {
-  font-size: 15px !important; line-height: 1.75 !important;
-}
-
-/* — apoyo: dentro de tarjetas y listas — */
-body .pr p,
-body .card p,
-body .service-card-desc,
-body .hub-desc,
-body .step-desc,
-body .value-desc,
-body .prop-for,
-body .feat span,
-body .dim span,
-body .prop-item,
-body .service-features li,
-body .pmc li,
-body .sc li,
-body .del-list li,
-body .plan-features li,
-body td {
-  font-size: 14px !important; line-height: 1.65 !important;
-}
-
-/* — legal: el pie. Va ultimo para que gane sobre `cuerpo`. — */
-body footer p,
-body .footer-bottom p,
-body .footer-tagline,
-body footer .container > p {
-  font-size: 12px !important; line-height: 1.6 !important;
-}
-
-</style>
+<meta name="theme-color" content="#EDB044">
+<link rel="preload" href="fonts/pf-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+<style>:root{--fondo:#EDB044;--tinta:#1C3129}</style>
+<script src="/seguimiento.js" defer></script>
+<script src="app.js" defer></script>
 </head>
-<body>
-<nav class="top-nav"><div class="container"><div class="top-nav-inner"><a href="index.html" class="nav-logo" style="display:flex;align-items:center;gap:12px;text-decoration:none"><img src="/img/nodriza-isotipo-nav.jpg" width="44" height="44" alt="Nodriza" style="width:36px;height:36px;border-radius:50%"><div style="font-family:var(--font-title);font-weight:900;font-size:17px;color:var(--verde);line-height:1.1">NODRIZA<small style="font-size:10px;font-weight:500;letter-spacing:.12em;color:var(--arena-dark);text-transform:uppercase;display:block">Agencia Digital</small></div></a><a href="index.html" class="back-btn">← Volver al inicio</a></div></div></nav>
-<header class="doc-header"><div class="container"><span class="tag">Método de Trabajo</span><h1>Metodología de Sprints<br>para tu crecimiento.</h1><p>Sprints de 2 semanas con entregables concretos, validación humana en cada paso y resultados medibles desde la semana uno. Sin sorpresas, sin demoras, sin fricción.</p></div></header>
-<div class="kpi-strip"><div class="container"><div class="kpi-grid"><div class="kpi-item"><div class="kpi-num">2</div><div class="kpi-label">Semanas / Sprint</div></div><div class="kpi-item"><div class="kpi-num">48h</div><div class="kpi-label">Feedback máximo</div></div><div class="kpi-item"><div class="kpi-num">100%</div><div class="kpi-label">Validación humana</div></div><div class="kpi-item"><div class="kpi-num">0</div><div class="kpi-label">Fricción operativa</div></div></div></div></div>
-<section class="doc-body"><div class="container">
-<h2>Cómo funciona</h2>
-<p>Cada proyecto Nodriza se ejecuta en <strong>sprints de 2 semanas</strong>. Cada sprint tiene un entregable concreto y un checkpoint de validación donde vos aprobás antes de avanzar. Esto permite ajustar la dirección en tiempo real y generar resultados visibles desde el inicio.</p>
-<p>El ciclo de cada sprint sigue 4 fases: <strong>Diagnóstico → Arquitectura → Ejecución → Validación</strong>.</p>
-
-<h2>Sprints según tu Plan</h2>
-<p>La cantidad de sprints depende del plan que elijas:</p>
-<div class="plan-map">
-<div class="pmc lt"><div class="pt">Plan A — Identidad</div><h4>Base de Marca</h4><div class="ptm">2 sprints · 4 semanas</div><ul><li>Sprint 1: Diagnóstico & Diseño</li><li>Sprint 2: Ejecución & Entrega</li></ul><a href="plan-a.html" class="pl">Ver detalle del plan →</a></div>
-<div class="pmc dk"><div class="pt">Plan B — Estrategia</div><h4>Marca + Marketing</h4><div class="ptm">4 sprints · 8 semanas</div><ul><li>Sprint 1: Diagnóstico de ADN</li><li>Sprint 2: Identidad & Arquitectura</li><li>Sprint 3: Marketing & Contenido</li><li>Sprint 4: Meta Ads & Plan de Negocio</li></ul><a href="plan-b.html" class="pl">Ver detalle del plan →</a></div>
-<div class="pmc lt"><div class="pt">Plan C — Ecosistema</div><h4>Acompañamiento</h4><div class="ptm">5 sprints + 3 meses</div><ul><li>Sprint 1–2: Identidad completa</li><li>Sprint 3–4: Estrategia & Marketing</li><li>Sprint 5: Lanzamiento</li><li>+ 3 meses de acompañamiento</li></ul><a href="plan-c.html" class="pl">Ver detalle del plan →</a></div>
-</div>
-
-<h2>Roadmap Completo: 6 Sprints</h2>
-<p>El ecosistema completo (Plan C) cubre 12 semanas de ejecución + 3 meses de acompañamiento:</p>
-<div class="sg">
-<div class="sc lt"><div class="sn">01</div><div class="st">Diagnóstico de ADN</div><div class="sd">Semanas 1–2 · Plan A, B, C</div><p class="sp">Análisis profundo de tu marca, audiencia, competencia y oportunidades. Se define el brief estratégico que guía todos los sprints.</p><ul><li>Auditoría de marca existente</li><li>Análisis de competencia y benchmark</li><li>Definición de buyer personas</li><li>Brief estratégico v1.0</li></ul></div>
-<div class="sc dk"><div class="sn">02</div><div class="st">Identidad & Arquitectura</div><div class="sd">Semanas 3–4 · Plan A, B, C</div><p class="sp">Diseño de identidad visual y arquitectura técnica. Selección de dirección creativa aprobada por el cliente.</p><ul><li>Propuesta en 3 direcciones creativas</li><li>Paleta, tipografía y tono de voz</li><li>Wireframes de estructura web</li><li>Manual de marca completo</li></ul></div>
-<div class="sc lt"><div class="sn">03</div><div class="st">Marketing & Contenido</div><div class="sd">Semanas 5–6 · Plan B, C</div><p class="sp">Estrategia de marketing digital, plan de contenido y copywriting AIDA/PAS para todas las piezas.</p><ul><li>Estrategia de canales y contenido</li><li>Calendario editorial mensual</li><li>Copywriting de todas las secciones</li><li>Setup de analytics y tracking</li></ul></div>
-<div class="sc dk"><div class="sn">04</div><div class="st">Meta Ads & Plan de Negocio</div><div class="sd">Semanas 7–8 · Plan B, C</div><p class="sp">Campañas publicitarias con estructura CBO/ABO y plan de negocio completo con proyecciones.</p><ul><li>Campañas Meta Ads configuradas</li><li>Audiencias y creativos alineados al ADN</li><li>Plan de negocio y proyecciones</li><li>Revisiones ilimitadas hasta aprobación</li></ul></div>
-<div class="sc lt"><div class="sn">05</div><div class="st">Lanzamiento & Go-Live</div><div class="sd">Semanas 9–10 · Plan C</div><p class="sp">Deploy en producción, campañas activas, configuración de dominio y lanzamiento oficial.</p><ul><li>Deploy en Vercel/producción</li><li>Dominio y SSL configurados</li><li>Campañas activas y monitoreadas</li><li>Validación de KPIs iniciales</li></ul></div>
-<div class="sc dk"><div class="sn">06</div><div class="st">Optimización & Escalamiento</div><div class="sd">Semanas 11–12 + 3 meses · Plan C</div><p class="sp">Análisis de métricas, optimización basada en datos y acompañamiento continuo para escalar.</p><ul><li>Análisis de performance post-lanzamiento</li><li>Optimización de campañas según datos</li><li>Sesiones semanales de consultoría</li><li>Soporte prioritario durante 3 meses</li></ul></div>
-</div>
-
-<h2>Principios de Ejecución</h2>
-<div class="pg">
-<div class="pr"><h4>Transparencia Total</h4><p>Dashboard actualizado con progreso y bloqueadores. El cliente siempre sabe el estado exacto del proyecto.</p></div>
-<div class="pr"><h4>Validación Humana</h4><p>Cada entregable pasa por checkpoint de aprobación. La tecnología potencia, el humano decide. Nunca se avanza sin tu OK.</p></div>
-<div class="pr"><h4>Velocidad + Calidad</h4><p>Sprints cortos fuerzan priorización. Lo esencial con excelencia, no todo con mediocridad.</p></div>
-<div class="pr"><h4>Iteración con Datos</h4><p>Desde el Sprint 3, cada decisión se sustenta en métricas reales: conversión, engagement y ROI.</p></div>
-<div class="pr"><h4>Modularidad</h4><p>Cada módulo funciona independiente o integrado. Elegís el alcance según tu etapa y presupuesto.</p></div>
-</div>
-
-<h2>Herramientas del Ecosistema</h2>
-<p>Cada área del ecosistema Nodriza utiliza herramientas especializadas, seleccionadas por su performance y compatibilidad.</p>
-<div class="pg">
-<div class="pr">
-  <div style="margin-bottom:12px;opacity:0.7"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--verde)" stroke-width="1.5"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg></div>
-  <h4>Diseño</h4>
-  <p>Figma · Playfair Display + Montserrat · Paleta Nodriza (#2E4E42, #F7F1E6, #D2C4A7) · Adobe Illustrator</p>
-</div>
-<div class="pr">
-  <div style="margin-bottom:12px;opacity:0.7"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--verde)" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/><path d="m7 8 3 3-3 3"/><path d="M13 14h4"/></svg></div>
-  <h4>Desarrollo</h4>
-  <p>React · Next.js · Tailwind CSS · TypeScript · Vercel · GitHub · Node.js</p>
-</div>
-<div class="pr">
-  <div style="margin-bottom:12px;opacity:0.7"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--verde)" stroke-width="1.5"><path d="M12 2v4"/><path d="m16.2 7.8 2.9-2.9"/><path d="M18 12h4"/><path d="m16.2 16.2 2.9 2.9"/><path d="M12 18v4"/><path d="m4.9 19.1 2.9-2.9"/><path d="M2 12h4"/><path d="m4.9 4.9 2.9 2.9"/><circle cx="12" cy="12" r="4"/></svg></div>
-  <h4>Automatización</h4>
-  <p>Make.com · Zapier · Python · Supabase · APIs REST · Webhooks · Cron Jobs</p>
-</div>
-<div class="pr">
-  <div style="margin-bottom:12px;opacity:0.7"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--verde)" stroke-width="1.5"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/></svg></div>
-  <h4>Tecnología</h4>
-  <p>Claude (Anthropic) · GPT-4o · Gemini · System Prompts modulares · Vector DBs · RAG</p>
-</div>
-<div class="pr">
-  <div style="margin-bottom:12px;opacity:0.7"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--verde)" stroke-width="1.5"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.29,7 12,12 20.71,7"/><line x1="12" y1="22" x2="12" y2="12"/></svg></div>
-  <h4>Marketing</h4>
-  <p>Meta Ads Manager · Google Analytics 4 · Hotjar · Google Tag Manager · SEMrush</p>
-</div>
-<div class="pr">
-  <div style="margin-bottom:12px;opacity:0.7"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--verde)" stroke-width="1.5"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
-  <h4>Gestión de Proyecto</h4>
-  <p>Notion (sprints) · Slack (comunicación) · Loom (reviews async) · Google Meet · Calendly</p>
-</div>
-</div>
-</div></section>
-
-<section class="cta-bar"><div class="container"><h3>¿Listo para arrancar?</h3><p>Elegí tu plan y comenzamos el Sprint 1 esta semana.</p><a href="index.html#planes" class="btn">Ver Planes de Trabajo →</a></div></section>
-<footer><div class="container"><p>&copy; 2026 Nodriza Agencia Digital. Todos los derechos reservados.</p><p class="footer-contacto"><a href="mailto:ssilva@nodrizaestudio.com.ar">ssilva@nodrizaestudio.com.ar</a><span aria-hidden="true"> &middot; </span><a href="https://wa.me/5491123780857" rel="noopener">+54 11 2378-0857</a><span aria-hidden="true"> &middot; </span>Buenos Aires, Argentina</p></div></footer>
-</body>
-</html>
+<body data-paginas="index.html,modulo-identidad.html,modulo-web.html,modulo-automatizacion.html,modulo-agentes.html,metodo-raiz-viva.html,metodo-punto01-diagnostico.html,metodo-punto02-identidad.html,metodo-punto03-presencia.html,metodo-punto04-posicionamiento.html,metodologia-sprints-nodriza.html,plan-accion-identidad.html,plan-accion-web.html,plan-accion-automatizacion.html,plan-accion-agentes.html,contacto.html,cuestionario.html,cuestionario-identidad.html,cuestionario-web.html,cuestionario-automatizacion.html,cuestionario-agentes.html,empezar.html">
+<a class="saltar" href="#principal">Ir al contenido</a>
+<canvas id="gl" aria-hidden="true"></canvas>
+<header class="nav"><a class="marca" href="index.html" aria-label="Nodriza, inicio"><img src="img/isotipo-96.png" alt="" width="40" height="40"><span>NODRIZA</span></a>
+<nav aria-label="Principal"><a href="metodo-raiz-viva.html">Método Raíz Viva</a><a href="index.html#modulos">Módulos</a><a class="x" href="metodologia-sprints-nodriza.html">Cómo trabajamos</a><a href="contacto.html">Contacto</a><a class="portal" href="https://portal.nodrizaestudio.com.ar">Portal de clientes</a><button class="abre" type="button" aria-expanded="false" aria-controls="menu"><i aria-hidden="true"></i><span>Menú</span></button></nav></header>
+<div class="menu" id="menu" inert><ul><li><a href="index.html" data-f="capullo" data-b="#E8835F" data-c="#1C3129" data-h="#2E4E42,#6FA36A,#CFE0B8" data-l="1">Inicio</a></li><li><a href="metodo-raiz-viva.html" data-f="helecho" data-b="#CFE0B8" data-c="#1C3129" data-h="#2E4E42,#5B8A54,#E8835F" data-l="1">Método Raíz Viva</a></li><li><a href="modulo-identidad.html" data-f="flor" data-b="#2E4E42" data-c="#F7F1E6" data-h="#E8835F,#F2A98F,#EDB044" data-l="1">Identidad Orgánica</a></li><li><a href="modulo-web.html" data-f="pantallas" data-b="#EDB044" data-c="#1C3129" data-h="#2E4E42,#A9502F,#F7F1E6" data-l="1">Desarrollo Web/App</a></li><li><a href="modulo-automatizacion.html" data-f="cadena" data-b="#F2D3C0" data-c="#1C3129" data-h="#A9502F,#EDB044,#2E4E42" data-l="1">Automatización</a></li><li><a href="modulo-agentes.html" data-f="asistente" data-b="#3A7650" data-c="#F7F1E6" data-h="#F7F1E6,#1C3129,#E8835F" data-l="1">Agentes Digitales</a></li><li><a href="metodologia-sprints-nodriza.html" data-f="ola" data-b="#F7F1E6" data-c="#1C3129" data-h="#E8835F,#2E4E42,#EDB044" data-l="1">Cómo trabajamos</a></li><li><a href="https://portal.nodrizaestudio.com.ar" data-f="puerta" data-b="#2E4E42" data-c="#F7F1E6" data-h="#E8835F,#F2A98F,#EDB044" data-l="1">Portal de clientes</a></li><li><a href="cuestionario.html" data-f="interrogacion" data-b="#F2A98F" data-c="#1C3129" data-h="#2E4E42,#A9502F,#5B8A54" data-l="1">Cuestionario</a></li><li><a href="contacto.html" data-f="bocadillo" data-b="#F3C65B" data-c="#1C3129" data-h="#E8835F,#A9502F,#3A7650" data-l="1">Contacto</a></li></ul></div>
+<div class="tallo" aria-hidden="true"><i></i></div>
+<main id="principal" tabindex="-1"><section class="e hero sub" data-f="ola" data-b="#EDB044" data-c="#1C3129" data-h="#2E4E42,#A9502F,#F7F1E6" data-l="1" style="--c:#1C3129;--b:#EDB044;--h1:#2E4E42;--h2:#A9502F;--h3:#F7F1E6"><div class="v"><div class="t"><h1>Sabés qué pasa cada semana</h1><p class="f">Trabajamos en sprints: tramos cortos que cierran con algo que se puede ver, probar y aprobar. No con un informe de avance.</p><div class="datos"><div class="dato"><b>2 semanas</b><span>dura cada sprint</span></div><div class="dato"><b>48 horas</b><span>para revisar cada entrega</span></div></div></div></div></section><section class="e  der" data-f="cadena" data-b="#2E4E42" data-c="#F7F1E6" data-h="#E8835F,#F2A98F,#EDB044" data-l="-1" style="--c:#F7F1E6;--b:#2E4E42;--h1:#E8835F;--h2:#F2A98F;--h3:#EDB044"><div class="v"><div class="t"><h2>Cada sprint tiene cuatro momentos</h2><ul class="items"><li><b>Diagnóstico</b><span>Qué hace falta y por qué.</span></li><li><b>Arquitectura</b><span>Cómo se va a resolver.</span></li><li><b>Ejecución</b><span>Se construye, con revisiones en el camino.</span></li><li><b>Validación</b><span>Lo ves, lo probás y lo aprobás. Recién ahí seguimos.</span></li></ul></div></div></section><section class="e " data-f="espejo" data-b="#F3C65B" data-c="#1C3129" data-h="#E8835F,#A9502F,#3A7650" data-l="1" data-largo style="--c:#1C3129;--b:#F3C65B;--h1:#E8835F;--h2:#A9502F;--h3:#3A7650"><div class="v"><div class="t"><h2>Qué hace cada uno</h2><div class="filas"><div class="fila hj"><h3>De nuestro lado</h3><p>Proponemos, diseñamos, construimos y explicamos cada decisión. Avisamos antes si una fecha se mueve.</p></div><div class="fila hj"><h3>De tu lado</h3><p>Contarnos tu negocio, revisar cada entrega dentro de las 48 horas y decir con franqueza qué te cierra y qué no.</p></div><div class="fila hj"><h3>Entre los dos</h3><p>Las aprobaciones. Nada pasa al tramo siguiente sin tu sí, y todo queda anotado en tu portal.</p></div></div></div></div></section><section class="e  der" data-f="escalones" data-b="#F2D3C0" data-c="#1C3129" data-h="#A9502F,#EDB044,#2E4E42" data-l="-1" data-largo style="--c:#1C3129;--b:#F2D3C0;--h1:#A9502F;--h2:#EDB044;--h3:#2E4E42"><div class="v"><div class="t"><h2>El recorrido completo</h2><p class="f">Son seis sprints. Podés hacer todos o solo los que tu marca necesita.</p><div class="filas"><div class="fila hj"><p class="cu">Semanas 1 y 2</p><h3>Diagnóstico de ADN</h3><p>Análisis de la marca, la audiencia y la competencia. De acá sale el brief que guía todo lo demás.</p><ul><li>Auditoría de la marca</li><li>Análisis de competencia</li><li>Perfiles de cliente</li><li>Brief estratégico</li></ul></div><div class="fila hj"><p class="cu">Semanas 3 y 4</p><h3>Identidad y arquitectura</h3><p>Identidad visual y estructura técnica, con una dirección creativa elegida por vos.</p><ul><li>Propuesta en tres direcciones</li><li>Paleta, tipografía y voz</li><li>Bocetos de la web</li><li>Manual de marca</li></ul></div><div class="fila hj"><p class="cu">Semanas 5 y 6</p><h3>Marketing y contenido</h3><p>Estrategia, plan de contenido y textos de todas las piezas.</p><ul><li>Canales y contenido</li><li>Calendario mensual</li><li>Textos de cada sección</li><li>Medición configurada</li></ul></div><div class="fila hj"><p class="cu">Semanas 7 y 8</p><h3>Campañas y plan de negocio</h3><p>Publicidad en Meta y un plan de negocio con proyecciones.</p><ul><li>Campañas configuradas</li><li>Audiencias y piezas</li><li>Plan de negocio</li><li>Revisión y aprobación</li></ul></div><div class="fila hj"><p class="cu">Semanas 9 y 10</p><h3>Lanzamiento</h3><p>Todo en línea, con dominio propio y campañas activas.</p><ul><li>Publicación del sitio</li><li>Dominio y seguridad</li><li>Campañas en marcha</li><li>Primeras mediciones</li></ul></div><div class="fila hj"><p class="cu">Semanas 11 y 12</p><h3>Mejora continua</h3><p>Se lee lo que pasó y se ajusta con datos.</p><ul><li>Análisis de resultados</li><li>Ajuste de campañas</li><li>Sesiones de consultoría</li><li>Soporte prioritario</li></ul></div></div></div></div></section><section class="e " data-f="faro" data-b="#A9502F" data-c="#F7F1E6" data-h="#CFE0B8,#EDB044,#7FB069" data-l="1" data-largo style="--c:#F7F1E6;--b:#A9502F;--h1:#CFE0B8;--h2:#EDB044;--h3:#7FB069"><div class="v"><div class="t"><h2>Lo que no se negocia</h2><div class="filas"><div class="fila hj"><h3>Transparencia</h3><p>El avance, los archivos y lo que está trabado se ven en tu portal, en cualquier momento.</p></div><div class="fila hj"><h3>Validación humana</h3><p>Nada avanza sin tu aprobación. La tecnología acelera; vos decidís.</p></div><div class="fila hj"><h3>Lo esencial, bien hecho</h3><p>Los tramos cortos obligan a elegir. Preferimos pocas cosas excelentes.</p></div><div class="fila hj"><h3>Decisiones con datos</h3><p>Desde el tercer sprint, cada cambio se apoya en lo que se midió.</p></div><div class="fila hj"><h3>Por módulos</h3><p>Cada módulo funciona solo o junto a los otros. Elegís el alcance según tu etapa.</p></div></div></div></div></section><section class="e " data-f="puerta" data-b="#CFE0B8" data-c="#1C3129" data-h="#2E4E42,#5B8A54,#E8835F" data-l="1" style="--c:#1C3129;--b:#CFE0B8;--h1:#2E4E42;--h2:#5B8A54;--h3:#E8835F"><div class="v"><div class="t"><h2>Todo queda en tu portal</h2><p class="f">Cada entrega, cada archivo y cada respuesta, en un lugar privado al que solo entrás vos.</p><div class="dupla"><a class="btn" href="https://portal.nodrizaestudio.com.ar">Entrar al portal</a></div></div></div></section><section class="e centro contacto una" id="contacto" data-f="corazon" data-b="#1C3129" data-c="#F7F1E6" data-h="#E8835F,#EDB044,#F2A98F" data-l="0" style="--c:#F7F1E6;--b:#1C3129;--h1:#E8835F;--h2:#EDB044;--h3:#F2A98F"><div class="v"><div class="t"><h2>¿Arrancamos?</h2><p class="f" style="margin-inline:auto">Contanos en qué está tu marca y armamos el primer sprint.</p><div class="dupla"><a class="btn" href="contacto.html">Contanos tu proyecto</a><a class="btn lin" href="https://wa.me/5491123780857" target="_blank" rel="noopener">Escribir por WhatsApp</a></div></div><footer class="pie"><span>NODRIZA, 2026</span><div><a href="mailto:ssilva@nodrizaestudio.com.ar">ssilva@nodrizaestudio.com.ar</a><a href="https://portal.nodrizaestudio.com.ar">Portal de clientes</a></div></footer></div></section></main>
+</body></html>
