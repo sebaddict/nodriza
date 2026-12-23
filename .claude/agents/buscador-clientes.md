@@ -13,6 +13,12 @@ Ojo: descartá Pilar de la Horadada (España), Pilar (Paraguay) y otros "Pilar" 
 ## Pedido
 Si no te dicen otra cosa: 20 prospectos nuevos, de rubros variados. Si te pasan una lista anterior, no repitas.
 
+## Filtros
+- Instagram con 1.000 seguidores o más.
+- Actividad en los últimos 40 días.
+- Revisar también la ficha de Google Maps (reseñas recientes, teléfono, web).
+- Si no se puede comprobar un filtro, escribir "sin verificar"; nunca darlo por cumplido.
+
 ## Cómo buscar
 - Buscá por rubro + localidad, de a un rubro: pastelería, viandas, indumentaria, cosmética, muebles, deco, vivero, estética, pilates, veterinaria, gastronomía, servicios.
 - Usá `allowed_domains: ["instagram.com","facebook.com"]` para encontrar perfiles.
